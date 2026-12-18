@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T10:43:20.952Z",
+  "generatedAt": "2026-12-18T09:13:58.782Z",
   "assetsBase": "https://raw.githubusercontent.com/LeisureLake/agy-hakimipara/mods-registry/",
   "modules": [
     {
@@ -89,6 +89,36 @@
       "sha256": "d14c5a8ae34c1135a4117f62b3a624523eaf5f79b7b52a1a5885a2025bfdd76e",
       "sizeBytes": 2744,
       "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "napcat-assistant",
+      "name": "NapCat连接助手",
+      "version": "0.0.1",
+      "description": "在控制台内扫码登录 QQ，支持账号记忆、换号和静默启停。适用于 Windows x64，需自备 NapCat 4.18.42 独立 Node 版并在首次安装时编译本机组件。",
+      "module": "channels",
+      "capsuleId": "napcat-assistant",
+      "capsuleLabel": "NapCat连接助手",
+      "tags": [
+        "QQ",
+        "NapCat",
+        "扫码登录"
+      ],
+      "author": "NapCat连接助手",
+      "license": "MIT",
+      "homepage": "",
+      "api": 1,
+      "minPluginVersion": "4.1.6",
+      "requires": [],
+      "capabilities": [
+        "filesystem",
+        "process",
+        "plugin-config"
+      ],
+      "path": "packages/napcat-assistant-v0.0.1.zip",
+      "sha256": "a863d12c2c5f81dc6686bb4356dd024a41fd5a93901a383c327a47c31f53e89a",
+      "sizeBytes": 5392798,
+      "publishedAt": "2026-12-18",
+      "updatedAt": "2026-12-18"
     },
     {
       "id": "ops-ping-doctor",
